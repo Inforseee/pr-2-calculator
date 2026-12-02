@@ -38,3 +38,7 @@ def modulo(a, b):
     if b == 0:
         raise ValueError("Деление на ноль невозможно")
     return a % b
+
+def cos(x):
+    """Косинус (x в радианах)"""
+    return math.cos(x)
