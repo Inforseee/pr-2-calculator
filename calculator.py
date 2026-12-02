@@ -46,3 +46,7 @@ def cos(x):
 def floor(x):
     """Округление в меньшую сторону"""
     return math.floor(x)
+
+def ceil(x):
+    """Округление в большую сторону"""
+    return math.ceil(x)
