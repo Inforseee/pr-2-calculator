@@ -18,3 +18,7 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Деление на ноль невозможно")
     return a / b
+
+def power(base, exp):
+    """Возведение в степень"""
+    return base ** exp
