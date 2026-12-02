@@ -74,3 +74,46 @@ def memory_clear():
 def memory_recall():
     """mr — показать значение из памяти"""
     return _memory
+
+if __name__ == '__main__':
+    print("=== Добро пожаловать в Калькулятор ===")
+    while True:
+        print("\nВыберите операцию:")
+        print("1. Сложение (+)")
+        print("2. Вычитание (-)")
+        print("3. Умножение (*)")
+        print("4. Деление (/)")
+        print("5. Квадратный корень")
+        print("6. Возведение в степень")
+        print("0. Выход")
+        
+        choice = input("Ваш выбор (0-6): ")
+        
+        if choice == '0':
+            print("До свидания!")
+            break
+            
+        if choice in ('1', '2', '3', '4', '6'):
+            try:
+                a = float(input("Введите первое число: "))
+                b = float(input("Введите второе число: "))
+                if choice == '1': print("Результат:", add(a, b))
+                elif choice == '2': print("Результат:", subtract(a, b))
+                elif choice == '3': print("Результат:", multiply(a, b))
+                elif choice == '4': print("Результат:", divide(a, b))
+                elif choice == '6': print("Результат:", power(a, b))
+            except ValueError as e:
+                print("Ошибка:", e)
+            except Exception:
+                print("Неверный ввод! Введите числа.")
+                
+        elif choice == '5':
+            try:
+                x = float(input("Введите число: "))
+                print("Результат:", sqrt(x))
+            except ValueError as e:
+                print("Ошибка:", e)
+            except Exception:
+                print("Неверный ввод! Введите число.")
+        else:
+            print("Неверный пункт меню, попробуйте снова.")
