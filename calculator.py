@@ -42,3 +42,7 @@ def modulo(a, b):
 def cos(x):
     """Косинус (x в радианах)"""
     return math.cos(x)
+
+def floor(x):
+    """Округление в меньшую сторону"""
+    return math.floor(x)
