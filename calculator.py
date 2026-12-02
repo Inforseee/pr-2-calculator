@@ -50,3 +50,27 @@ def floor(x):
 def ceil(x):
     """Округление в большую сторону"""
     return math.ceil(x)
+
+_memory = 0.0
+
+def memory_add(x):
+    """m+ — добавить в память"""
+    global _memory
+    _memory += x
+    return _memory
+
+def memory_subtract(x):
+    """m- — вычесть из памяти"""
+    global _memory
+    _memory -= x
+    return _memory
+
+def memory_clear():
+    """mc — очистить память"""
+    global _memory
+    _memory = 0.0
+    return _memory
+
+def memory_recall():
+    """mr — показать значение из памяти"""
+    return _memory
