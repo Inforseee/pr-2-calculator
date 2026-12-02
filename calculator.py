@@ -22,3 +22,9 @@ def divide(a, b):
 def power(base, exp):
     """Возведение в степень"""
     return base ** exp
+
+def sqrt(x):
+    """Квадратный корень с проверкой отрицательного числа"""
+    if x < 0:
+        raise ValueError("Корень из отрицательного числа не существует")
+    return math.sqrt(x)
