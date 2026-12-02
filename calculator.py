@@ -28,3 +28,7 @@ def sqrt(x):
     if x < 0:
         raise ValueError("Корень из отрицательного числа не существует")
     return math.sqrt(x)
+
+def sin(x):
+    """Синус (x в радианах)"""
+    return math.sin(x)
