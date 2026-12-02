@@ -32,3 +32,9 @@ def sqrt(x):
 def sin(x):
     """Синус (x в радианах)"""
     return math.sin(x)
+
+def modulo(a, b):
+    """Остаток от деления"""
+    if b == 0:
+        raise ValueError("Деление на ноль невозможно")
+    return a % b
