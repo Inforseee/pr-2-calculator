@@ -2,7 +2,7 @@
 import math
 
 def add(a, b):
-    """Сложение двух чисел"""
+    """Сложение (версия А)"""
     return a + b
 
 def subtract(a, b):
